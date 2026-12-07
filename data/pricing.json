@@ -2,12 +2,12 @@
   "meta": {
     "schema_version": "3.0",
     "source": "https://aws.amazon.com/bedrock/pricing/",
-    "last_scraped_at": "2026-11-23",
-    "pricing_updated_at": "2026-10-12",
+    "last_scraped_at": "2026-12-07",
+    "pricing_updated_at": "2026-12-07",
     "parser_version": "4",
-    "last_inventory_sync_at": "2026-11-23",
+    "last_inventory_sync_at": "2026-12-07",
     "models_known_to_aws": 147,
-    "last_price_list_at": "2026-11-23",
+    "last_price_list_at": "2026-12-07",
     "price_list_region": "us-east-1",
     "products": [
       {
@@ -19,7 +19,7 @@
       }
     ],
     "bedrock_offer_region": "us-east-1",
-    "last_bedrock_offer_at": "2026-11-23",
+    "last_bedrock_offer_at": "2026-12-07",
     "default_price_region": "us-east-1",
     "price_list_regions": [
       "af-south-1",
@@ -311,6 +311,4375 @@
             "per_second": null,
             "per_search_unit": null
           }
+        }
+      }
+    },
+    {
+      "model_id": "amazon.ergo-1.0-mantle",
+      "display_name": "Ergo 1.0 Mantle",
+      "provider": "Amazon",
+      "pricing_type": "token",
+      "pricing_source": "price_list",
+      "regions": [
+        "us-east-1"
+      ],
+      "on_demand": {
+        "input_per_1m": 1.1,
+        "output_per_1m": 3.3,
+        "standard_per_image": null,
+        "premium_per_image": null,
+        "per_second": null,
+        "per_search_unit": null
+      },
+      "context_window": null,
+      "modalities": [
+        "text"
+      ],
+      "notes": null,
+      "availability": "ga",
+      "alternate_ids": [],
+      "list_prices": {
+        "ap-south-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          }
+        },
+        "af-south-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-south-2": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-west-1": {
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-4": {
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-6": {
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          }
+        },
+        "ap-south-2": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          }
+        },
+        "eu-central-2": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-east-2": {
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-central-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          }
+        },
+        "us-west-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-east-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-west-2": {
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-north-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          }
+        },
+        "il-central-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-west-3": {
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "me-south-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          }
+        },
+        "mx-central-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ca-west-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "me-central-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-northeast-1": {
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-south-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          }
+        },
+        "ap-east-2": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-northeast-2": {
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "sa-east-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-west-2": {
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-2": {
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ca-central-1": {
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-7": {
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-3": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          }
+        },
+        "ap-southeast-5": {
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-northeast-3": {
+          "on_demand": {
+            "input_per_1m": 1.1,
+            "output_per_1m": 3.3,
+            "standard_per_image": null,
+            "premium_per_image": null,
+            "per_second": null,
+            "per_search_unit": null
+          },
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          },
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        }
+      },
+      "price_provenance": {
+        "ap-south-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS3-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "C5G9UWPU9N5V4C5M",
+          "region": "ap-south-1",
+          "tier": "cache_global"
+        },
+        "ap-south-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS3-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "4ZV5GCY84EZQHQNZ",
+          "region": "ap-south-1",
+          "tier": "cache_global"
+        },
+        "ap-south-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS3-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "6AE2WMF4D2EV2MEX",
+          "region": "ap-south-1",
+          "tier": "cache"
+        },
+        "ap-south-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS3-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "GR7KMZ5BTSWJ5JKA",
+          "region": "ap-south-1",
+          "tier": "cache"
+        },
+        "ap-south-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS3-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "DNKVXBGY5BMM724U",
+          "region": "ap-south-1",
+          "tier": "on_demand"
+        },
+        "ap-south-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS3-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "84X6J2PXPXDSK943",
+          "region": "ap-south-1",
+          "tier": "on_demand"
+        },
+        "af-south-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "AFS1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "Y77JSRHXBU6RYZD5",
+          "region": "af-south-1",
+          "tier": "cache_global"
+        },
+        "af-south-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "AFS1-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "STWP9WAJGTB8MY7E",
+          "region": "af-south-1",
+          "tier": "cache_global"
+        },
+        "af-south-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "AFS1-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "S352W5CV3EUAWA8H",
+          "region": "af-south-1",
+          "tier": "on_demand"
+        },
+        "af-south-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "AFS1-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "W3284JDA49AVDFT7",
+          "region": "af-south-1",
+          "tier": "on_demand"
+        },
+        "af-south-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "AFS1-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "S3KK38JRRJXH5ZVR",
+          "region": "af-south-1",
+          "tier": "cache"
+        },
+        "af-south-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "AFS1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "MPWUP9HFQSWGXMWB",
+          "region": "af-south-1",
+          "tier": "cache"
+        },
+        "eu-south-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS2-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "JQRE3MV8AY887KJJ",
+          "region": "eu-south-2",
+          "tier": "cache"
+        },
+        "eu-south-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "EY82CA7F8GYEME42",
+          "region": "eu-south-2",
+          "tier": "cache"
+        },
+        "eu-south-2.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS2-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "E3Q8XHT48J8CJJCJ",
+          "region": "eu-south-2",
+          "tier": "on_demand"
+        },
+        "eu-south-2.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS2-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "H8DUSFH9D8K3SABH",
+          "region": "eu-south-2",
+          "tier": "on_demand"
+        },
+        "eu-south-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS2-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "BZWNVYCQXXV4FSP2",
+          "region": "eu-south-2",
+          "tier": "cache_global"
+        },
+        "eu-south-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "Y59JCKUWYCJTZYAY",
+          "region": "eu-south-2",
+          "tier": "cache_global"
+        },
+        "eu-west-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EU-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "DSABVN4W39E2ZVHW",
+          "region": "eu-west-1",
+          "tier": "on_demand"
+        },
+        "eu-west-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EU-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "49XN9RZYV5G6JAT5",
+          "region": "eu-west-1",
+          "tier": "on_demand"
+        },
+        "eu-west-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EU-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "NJ36ZKRRDXUDX4HB",
+          "region": "eu-west-1",
+          "tier": "cache"
+        },
+        "eu-west-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EU-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "5CK3C6XPEGGNYM9H",
+          "region": "eu-west-1",
+          "tier": "cache"
+        },
+        "eu-west-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EU-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "NA4B59WSR5E9K6PY",
+          "region": "eu-west-1",
+          "tier": "cache_global"
+        },
+        "eu-west-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EU-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "6XM9NNHC8GZ9NVU6",
+          "region": "eu-west-1",
+          "tier": "cache_global"
+        },
+        "ap-southeast-4.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS6-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "NRN8JCAZPKCFDE4W",
+          "region": "ap-southeast-4",
+          "tier": "on_demand"
+        },
+        "ap-southeast-4.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS6-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "KWK32367TJ8C24ZA",
+          "region": "ap-southeast-4",
+          "tier": "on_demand"
+        },
+        "ap-southeast-4.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS6-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "8ASJ4TEZ6FUA7DQC",
+          "region": "ap-southeast-4",
+          "tier": "cache"
+        },
+        "ap-southeast-4.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS6-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "UXXS4E6Z3Q9CHKCF",
+          "region": "ap-southeast-4",
+          "tier": "cache"
+        },
+        "ap-southeast-4.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS6-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "23MWW2VYZ3884NVU",
+          "region": "ap-southeast-4",
+          "tier": "cache_global"
+        },
+        "ap-southeast-4.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS6-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "F94XX7N28N96D8BY",
+          "region": "ap-southeast-4",
+          "tier": "cache_global"
+        },
+        "ap-southeast-6.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS8-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "WKJB77SECGWZSQ4Y",
+          "region": "ap-southeast-6",
+          "tier": "on_demand"
+        },
+        "ap-southeast-6.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS8-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "R7VQPVX4VRD6R2C8",
+          "region": "ap-southeast-6",
+          "tier": "on_demand"
+        },
+        "ap-southeast-6.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS8-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "U3Q6QE7CT9Z4NXUR",
+          "region": "ap-southeast-6",
+          "tier": "cache_global"
+        },
+        "ap-southeast-6.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS8-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "FR3PHYM9NN8JZ7DP",
+          "region": "ap-southeast-6",
+          "tier": "cache_global"
+        },
+        "ap-southeast-6.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS8-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "6EEUZ3D844PAX3ZA",
+          "region": "ap-southeast-6",
+          "tier": "cache"
+        },
+        "ap-southeast-6.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS8-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "G5FG6TBMFUEYN3J4",
+          "region": "ap-southeast-6",
+          "tier": "cache"
+        },
+        "ap-southeast-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS1-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "G2J85RJ5JGYRDM6V",
+          "region": "ap-southeast-1",
+          "tier": "cache_global"
+        },
+        "ap-southeast-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "WSCHVGSYHM9HWBK5",
+          "region": "ap-southeast-1",
+          "tier": "cache_global"
+        },
+        "ap-southeast-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "HW2FTVN6H5S4DWTH",
+          "region": "ap-southeast-1",
+          "tier": "cache"
+        },
+        "ap-southeast-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS1-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "TYWNXNVAWT234MSZ",
+          "region": "ap-southeast-1",
+          "tier": "cache"
+        },
+        "ap-southeast-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS1-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "6GJUPDWSSWDXHR7T",
+          "region": "ap-southeast-1",
+          "tier": "on_demand"
+        },
+        "ap-southeast-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS1-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "M3T5JTVJ9JTY459S",
+          "region": "ap-southeast-1",
+          "tier": "on_demand"
+        },
+        "ap-south-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS5-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "B2QQ397WPR363GUK",
+          "region": "ap-south-2",
+          "tier": "cache_global"
+        },
+        "ap-south-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS5-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "B3888BFMZXR43UCF",
+          "region": "ap-south-2",
+          "tier": "cache_global"
+        },
+        "ap-south-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS5-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "VWUA4796XMUE48FR",
+          "region": "ap-south-2",
+          "tier": "cache"
+        },
+        "ap-south-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS5-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "QYVNMN47HA5PJFAE",
+          "region": "ap-south-2",
+          "tier": "cache"
+        },
+        "ap-south-2.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS5-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "44FKRZVEJTJFTQV6",
+          "region": "ap-south-2",
+          "tier": "on_demand"
+        },
+        "ap-south-2.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS5-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "22MMUUUYQEHUJ4ZM",
+          "region": "ap-south-2",
+          "tier": "on_demand"
+        },
+        "eu-central-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "PB5MCJHJH65R3EYS",
+          "region": "eu-central-2",
+          "tier": "cache_global"
+        },
+        "eu-central-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC2-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "JG87TNENQ23CSS6Z",
+          "region": "eu-central-2",
+          "tier": "cache_global"
+        },
+        "eu-central-2.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC2-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "FFGG9ZAZZKXEPZ3D",
+          "region": "eu-central-2",
+          "tier": "on_demand"
+        },
+        "eu-central-2.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC2-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "X2CC9BCF5V2J4JC3",
+          "region": "eu-central-2",
+          "tier": "on_demand"
+        },
+        "eu-central-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "47CTGRAP9SNQUEBN",
+          "region": "eu-central-2",
+          "tier": "cache"
+        },
+        "eu-central-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC2-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "ZVSRSC8WQXE5TEZJ",
+          "region": "eu-central-2",
+          "tier": "cache"
+        },
+        "us-east-2.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE2-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "2F8UZ4C9S2ZCU3UX",
+          "region": "us-east-2",
+          "tier": "on_demand"
+        },
+        "us-east-2.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE2-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "Z9TJU9M4J6XUFCBV",
+          "region": "us-east-2",
+          "tier": "on_demand"
+        },
+        "us-east-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "BBCCVGUQ8EYDYK88",
+          "region": "us-east-2",
+          "tier": "cache_global"
+        },
+        "us-east-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE2-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "C7DWW44ZWJT6FPKH",
+          "region": "us-east-2",
+          "tier": "cache_global"
+        },
+        "us-east-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "T86JT5VHSV7ZHJRS",
+          "region": "us-east-2",
+          "tier": "cache"
+        },
+        "us-east-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE2-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "79YHVRYCRD9SCH7H",
+          "region": "us-east-2",
+          "tier": "cache"
+        },
+        "eu-central-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC1-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "DSZ6WVESQJBK3VVQ",
+          "region": "eu-central-1",
+          "tier": "cache"
+        },
+        "eu-central-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "C6H78J5MH7X37KT7",
+          "region": "eu-central-1",
+          "tier": "cache"
+        },
+        "eu-central-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "AN65HG44CQAH5NCB",
+          "region": "eu-central-1",
+          "tier": "cache_global"
+        },
+        "eu-central-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC1-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "9XGNQ997SSBYH3Q9",
+          "region": "eu-central-1",
+          "tier": "cache_global"
+        },
+        "eu-central-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC1-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "4X3X5GYK8PHJHXYS",
+          "region": "eu-central-1",
+          "tier": "on_demand"
+        },
+        "eu-central-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC1-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "T8XZE25X485V28PV",
+          "region": "eu-central-1",
+          "tier": "on_demand"
+        },
+        "us-west-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW1-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "JMCD2XCA547QPU2U",
+          "region": "us-west-1",
+          "tier": "cache_global"
+        },
+        "us-west-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "GW2K6RXN6JBXYKPE",
+          "region": "us-west-1",
+          "tier": "cache_global"
+        },
+        "us-west-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW1-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "YXNKJK4T8BF7C26X",
+          "region": "us-west-1",
+          "tier": "on_demand"
+        },
+        "us-west-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW1-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "5MUBE9V9N3ZSAYFJ",
+          "region": "us-west-1",
+          "tier": "on_demand"
+        },
+        "us-west-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW1-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "C5RC6MPWDB27MVZ2",
+          "region": "us-west-1",
+          "tier": "cache"
+        },
+        "us-west-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "KQEUBXUMWT7GXE35",
+          "region": "us-west-1",
+          "tier": "cache"
+        },
+        "us-east-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE1-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "4W3QXBQ8TE36XHNC",
+          "region": "us-east-1",
+          "tier": "cache_global"
+        },
+        "us-east-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "FXDT9RXT4TQ5B6TC",
+          "region": "us-east-1",
+          "tier": "cache_global"
+        },
+        "us-east-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE1-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "2CH48SYFP54AX4EJ",
+          "region": "us-east-1",
+          "tier": "on_demand"
+        },
+        "us-east-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE1-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "3CS6G5MY9MU7T45M",
+          "region": "us-east-1",
+          "tier": "on_demand"
+        },
+        "us-east-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "YFENDABT7TPZT7CT",
+          "region": "us-east-1",
+          "tier": "cache"
+        },
+        "us-east-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE1-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "BB43MC5JJUVZQHVW",
+          "region": "us-east-1",
+          "tier": "cache"
+        },
+        "eu-west-2.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW2-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "W9CDQMADY4PV283C",
+          "region": "eu-west-2",
+          "tier": "on_demand"
+        },
+        "eu-west-2.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW2-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "6498SJAMJ5QDE4QR",
+          "region": "eu-west-2",
+          "tier": "on_demand"
+        },
+        "eu-west-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW2-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "9BNXBR8XUCHSJMVD",
+          "region": "eu-west-2",
+          "tier": "cache"
+        },
+        "eu-west-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "PJPWBRE3CY5GMQNE",
+          "region": "eu-west-2",
+          "tier": "cache"
+        },
+        "eu-west-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "97DJG2HD4RHRVH43",
+          "region": "eu-west-2",
+          "tier": "cache_global"
+        },
+        "eu-west-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW2-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "ZQRPA4598FJ7TQPA",
+          "region": "eu-west-2",
+          "tier": "cache_global"
+        },
+        "eu-north-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUN1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "KKWSBU6S22MNUTC8",
+          "region": "eu-north-1",
+          "tier": "cache"
+        },
+        "eu-north-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUN1-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "KZ8328WGD59VP5EY",
+          "region": "eu-north-1",
+          "tier": "cache"
+        },
+        "eu-north-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUN1-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "NP7ZFX2QPWW3TSPN",
+          "region": "eu-north-1",
+          "tier": "cache_global"
+        },
+        "eu-north-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUN1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "959UKRKJ3VGGZHX6",
+          "region": "eu-north-1",
+          "tier": "cache_global"
+        },
+        "eu-north-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUN1-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "N3ZQ5DH8E56FUPWE",
+          "region": "eu-north-1",
+          "tier": "on_demand"
+        },
+        "eu-north-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUN1-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "2R2BVQEKUE3SBNSV",
+          "region": "eu-north-1",
+          "tier": "on_demand"
+        },
+        "il-central-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "ILC1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "29B39ZB3WHY62BMS",
+          "region": "il-central-1",
+          "tier": "cache_global"
+        },
+        "il-central-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "ILC1-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "J64CBQJHW2BQP287",
+          "region": "il-central-1",
+          "tier": "cache_global"
+        },
+        "il-central-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "ILC1-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "JQPHFFP8NWMV89CJ",
+          "region": "il-central-1",
+          "tier": "on_demand"
+        },
+        "il-central-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "ILC1-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "GK7VTKHVFWDAQUAV",
+          "region": "il-central-1",
+          "tier": "on_demand"
+        },
+        "il-central-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "ILC1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "7YVWQ97U8PFSE5QU",
+          "region": "il-central-1",
+          "tier": "cache"
+        },
+        "il-central-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "ILC1-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "YSXHVFJQH3BQM77B",
+          "region": "il-central-1",
+          "tier": "cache"
+        },
+        "eu-west-3.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW3-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "JV58DW4TRA7VJ46W",
+          "region": "eu-west-3",
+          "tier": "on_demand"
+        },
+        "eu-west-3.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW3-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "CWDGXV3VHBD2PPHC",
+          "region": "eu-west-3",
+          "tier": "on_demand"
+        },
+        "eu-west-3.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW3-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "2Y4QGK4F3A68NGG4",
+          "region": "eu-west-3",
+          "tier": "cache_global"
+        },
+        "eu-west-3.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW3-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "ZHPB43H277MG364V",
+          "region": "eu-west-3",
+          "tier": "cache_global"
+        },
+        "eu-west-3.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW3-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "RDGFYEGNJFXWYT7H",
+          "region": "eu-west-3",
+          "tier": "cache"
+        },
+        "eu-west-3.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW3-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "MKNBQT8DTJWRYXMV",
+          "region": "eu-west-3",
+          "tier": "cache"
+        },
+        "me-south-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MES1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "XS8BM4YHTDF62YEK",
+          "region": "me-south-1",
+          "tier": "cache_global"
+        },
+        "me-south-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MES1-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "89Y26QAYW6R3JTQY",
+          "region": "me-south-1",
+          "tier": "cache_global"
+        },
+        "me-south-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MES1-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "WE9SXBS7WSX6A3XB",
+          "region": "me-south-1",
+          "tier": "cache"
+        },
+        "me-south-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MES1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "BMUH8W76W8HKDQS8",
+          "region": "me-south-1",
+          "tier": "cache"
+        },
+        "me-south-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MES1-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "X9TE7MCV6V9CC56M",
+          "region": "me-south-1",
+          "tier": "on_demand"
+        },
+        "me-south-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MES1-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "DCPKJMED5VT33MN5",
+          "region": "me-south-1",
+          "tier": "on_demand"
+        },
+        "mx-central-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MXC1-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "W4DTQHVQKJ8WMAQM",
+          "region": "mx-central-1",
+          "tier": "cache"
+        },
+        "mx-central-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MXC1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "7PQG4CBPJKZYFRYM",
+          "region": "mx-central-1",
+          "tier": "cache"
+        },
+        "mx-central-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MXC1-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "AAEA3GSYP2BD9GJS",
+          "region": "mx-central-1",
+          "tier": "on_demand"
+        },
+        "mx-central-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MXC1-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "48J96HKBA8UAZP4J",
+          "region": "mx-central-1",
+          "tier": "on_demand"
+        },
+        "mx-central-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MXC1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "ZCBWAH6M82B5P2E5",
+          "region": "mx-central-1",
+          "tier": "cache_global"
+        },
+        "mx-central-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MXC1-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "UDMZ2T6K8QYR324H",
+          "region": "mx-central-1",
+          "tier": "cache_global"
+        },
+        "ca-west-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "XT9Y52QGM38ZJVNH",
+          "region": "ca-west-1",
+          "tier": "cache"
+        },
+        "ca-west-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN2-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "2BKCBFK8D7H4J83R",
+          "region": "ca-west-1",
+          "tier": "cache"
+        },
+        "ca-west-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN2-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "JGEPR9E954WMVQ2W",
+          "region": "ca-west-1",
+          "tier": "on_demand"
+        },
+        "ca-west-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN2-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "8DJKD2PXG9BPRFHD",
+          "region": "ca-west-1",
+          "tier": "on_demand"
+        },
+        "ca-west-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN2-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "QEY9Q6J2G5SB5YMR",
+          "region": "ca-west-1",
+          "tier": "cache_global"
+        },
+        "ca-west-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "HYXS5X3RMSRCGU68",
+          "region": "ca-west-1",
+          "tier": "cache_global"
+        },
+        "me-central-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MEC1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "NSUD5XWSZPWCN3RS",
+          "region": "me-central-1",
+          "tier": "cache_global"
+        },
+        "me-central-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MEC1-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "3ZPGMF9NA9M7F8MB",
+          "region": "me-central-1",
+          "tier": "cache_global"
+        },
+        "me-central-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MEC1-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "35TJ9CBBF4D33ZNR",
+          "region": "me-central-1",
+          "tier": "on_demand"
+        },
+        "me-central-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MEC1-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "CVPQ44ERYVXTSBTS",
+          "region": "me-central-1",
+          "tier": "on_demand"
+        },
+        "me-central-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MEC1-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "TX3ZPNVR76NCUWFU",
+          "region": "me-central-1",
+          "tier": "cache"
+        },
+        "me-central-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MEC1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "3SFV87W9H759AUNN",
+          "region": "me-central-1",
+          "tier": "cache"
+        },
+        "ap-northeast-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN1-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "ZKUD4YBA5BWE8857",
+          "region": "ap-northeast-1",
+          "tier": "on_demand"
+        },
+        "ap-northeast-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN1-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "8EXG2TA4FTAS39SU",
+          "region": "ap-northeast-1",
+          "tier": "on_demand"
+        },
+        "ap-northeast-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN1-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "MJ3PQ8UGKY8H88MH",
+          "region": "ap-northeast-1",
+          "tier": "cache_global"
+        },
+        "ap-northeast-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "KSBNFRV8CTPFFET2",
+          "region": "ap-northeast-1",
+          "tier": "cache_global"
+        },
+        "ap-northeast-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "347E34QFKJB9Y9VJ",
+          "region": "ap-northeast-1",
+          "tier": "cache"
+        },
+        "ap-northeast-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN1-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "YJDTRRT964J673P4",
+          "region": "ap-northeast-1",
+          "tier": "cache"
+        },
+        "eu-south-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "7AZ4Y55Z2JYN3585",
+          "region": "eu-south-1",
+          "tier": "cache_global"
+        },
+        "eu-south-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS1-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "38D3M5R6TPH9FVFY",
+          "region": "eu-south-1",
+          "tier": "cache_global"
+        },
+        "eu-south-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS1-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "Q6JSMTF86E9EMJ48",
+          "region": "eu-south-1",
+          "tier": "cache"
+        },
+        "eu-south-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "QYA8C4CRNR6TXGZE",
+          "region": "eu-south-1",
+          "tier": "cache"
+        },
+        "eu-south-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS1-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "KEUNPURURFKFYSKJ",
+          "region": "eu-south-1",
+          "tier": "on_demand"
+        },
+        "eu-south-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS1-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "PGHKZ6C4AATVYQHE",
+          "region": "eu-south-1",
+          "tier": "on_demand"
+        },
+        "ap-east-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APE2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "6B4D44U7UHURWY2A",
+          "region": "ap-east-2",
+          "tier": "cache_global"
+        },
+        "ap-east-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APE2-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "994YYAN6QPPU7UAA",
+          "region": "ap-east-2",
+          "tier": "cache_global"
+        },
+        "ap-east-2.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APE2-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "67E56XFRRBN97C4F",
+          "region": "ap-east-2",
+          "tier": "on_demand"
+        },
+        "ap-east-2.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APE2-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "BY2K8D3UC77K3R38",
+          "region": "ap-east-2",
+          "tier": "on_demand"
+        },
+        "ap-east-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APE2-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "CD8H4W8ABB6THW3E",
+          "region": "ap-east-2",
+          "tier": "cache"
+        },
+        "ap-east-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APE2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "3UDUR6VTNE4S8QCX",
+          "region": "ap-east-2",
+          "tier": "cache"
+        },
+        "ap-northeast-2.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN2-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "QTMNBDAECJ45D7QX",
+          "region": "ap-northeast-2",
+          "tier": "on_demand"
+        },
+        "ap-northeast-2.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN2-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "97XY4KJCXPXWR59Z",
+          "region": "ap-northeast-2",
+          "tier": "on_demand"
+        },
+        "ap-northeast-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "SJ22X3UH43SDU5VE",
+          "region": "ap-northeast-2",
+          "tier": "cache_global"
+        },
+        "ap-northeast-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN2-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "72M9PQE935NGF2MP",
+          "region": "ap-northeast-2",
+          "tier": "cache_global"
+        },
+        "ap-northeast-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "J3UGBSEF3NHMGH5N",
+          "region": "ap-northeast-2",
+          "tier": "cache"
+        },
+        "ap-northeast-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN2-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "YJ6KMPP3FRQWZZJP",
+          "region": "ap-northeast-2",
+          "tier": "cache"
+        },
+        "sa-east-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "SAE1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "VF43HHMBQNV5ZHG4",
+          "region": "sa-east-1",
+          "tier": "cache_global"
+        },
+        "sa-east-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "SAE1-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "TYMR4JHKMFUTWYE8",
+          "region": "sa-east-1",
+          "tier": "cache_global"
+        },
+        "sa-east-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "SAE1-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "Y9KGXSHZUN9DTVQ8",
+          "region": "sa-east-1",
+          "tier": "on_demand"
+        },
+        "sa-east-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "SAE1-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "MTKF4NPDHWVGTXT9",
+          "region": "sa-east-1",
+          "tier": "on_demand"
+        },
+        "sa-east-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "SAE1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "3PGBBTRWQNYSTSFG",
+          "region": "sa-east-1",
+          "tier": "cache"
+        },
+        "sa-east-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "SAE1-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "YFB223M8S9Q2ZHY6",
+          "region": "sa-east-1",
+          "tier": "cache"
+        },
+        "us-west-2.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW2-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "V9XG2WUM4EUCEK99",
+          "region": "us-west-2",
+          "tier": "on_demand"
+        },
+        "us-west-2.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW2-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "ZZ3SDY2VGZ4F8XQS",
+          "region": "us-west-2",
+          "tier": "on_demand"
+        },
+        "us-west-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW2-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "XXRHT7H53VNT2MHM",
+          "region": "us-west-2",
+          "tier": "cache"
+        },
+        "us-west-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "G53E3UJPPRRNJ7T6",
+          "region": "us-west-2",
+          "tier": "cache"
+        },
+        "us-west-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW2-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "KMRV68CG5QCMTWBX",
+          "region": "us-west-2",
+          "tier": "cache_global"
+        },
+        "us-west-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "4NUVWDRE93ADF99T",
+          "region": "us-west-2",
+          "tier": "cache_global"
+        },
+        "ap-southeast-2.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS2-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "RZ58QVWMQGDZKKRC",
+          "region": "ap-southeast-2",
+          "tier": "on_demand"
+        },
+        "ap-southeast-2.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS2-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "5H8ENMYSJ9FK2SX8",
+          "region": "ap-southeast-2",
+          "tier": "on_demand"
+        },
+        "ap-southeast-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS2-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "GBSXTUVASGXU98FX",
+          "region": "ap-southeast-2",
+          "tier": "cache_global"
+        },
+        "ap-southeast-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "CWTZZQ35U2CKPRJD",
+          "region": "ap-southeast-2",
+          "tier": "cache_global"
+        },
+        "ap-southeast-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS2-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "VBMT7AA4RXKVPENG",
+          "region": "ap-southeast-2",
+          "tier": "cache"
+        },
+        "ap-southeast-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "FYDRYUSSS8FYPP5F",
+          "region": "ap-southeast-2",
+          "tier": "cache"
+        },
+        "ca-central-1.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN1-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "Y9A68M2EP75RY8JM",
+          "region": "ca-central-1",
+          "tier": "on_demand"
+        },
+        "ca-central-1.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN1-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "WZ5BQJ4G5JJYCZSZ",
+          "region": "ca-central-1",
+          "tier": "on_demand"
+        },
+        "ca-central-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN1-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "VDACBPAKGM8Y46ZE",
+          "region": "ca-central-1",
+          "tier": "cache"
+        },
+        "ca-central-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "694HBKAKPUJGWJDA",
+          "region": "ca-central-1",
+          "tier": "cache"
+        },
+        "ca-central-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "PGM9XPPUY5T7HA2A",
+          "region": "ca-central-1",
+          "tier": "cache_global"
+        },
+        "ca-central-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN1-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "FQBEQGTB9CMKE37Z",
+          "region": "ca-central-1",
+          "tier": "cache_global"
+        },
+        "ap-southeast-7.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS9-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "8928DZE22NFJXVXH",
+          "region": "ap-southeast-7",
+          "tier": "on_demand"
+        },
+        "ap-southeast-7.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS9-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "R6RYWVGW7HTFA82M",
+          "region": "ap-southeast-7",
+          "tier": "on_demand"
+        },
+        "ap-southeast-7.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS9-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "4BZ5BYH9DE5WMK9S",
+          "region": "ap-southeast-7",
+          "tier": "cache"
+        },
+        "ap-southeast-7.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS9-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "6GBCN6EZFKMXZMQF",
+          "region": "ap-southeast-7",
+          "tier": "cache"
+        },
+        "ap-southeast-7.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS9-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "XMNBKBY3D6J59YBG",
+          "region": "ap-southeast-7",
+          "tier": "cache_global"
+        },
+        "ap-southeast-7.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS9-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "5N4DFEYHWMA2WCTT",
+          "region": "ap-southeast-7",
+          "tier": "cache_global"
+        },
+        "ap-southeast-3.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS4-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "22N8NKT84HKEDBR6",
+          "region": "ap-southeast-3",
+          "tier": "cache"
+        },
+        "ap-southeast-3.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS4-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "37CB6SGE42H97FMF",
+          "region": "ap-southeast-3",
+          "tier": "cache"
+        },
+        "ap-southeast-3.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS4-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "H9MHMVSJMZC5QGZU",
+          "region": "ap-southeast-3",
+          "tier": "cache_global"
+        },
+        "ap-southeast-3.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS4-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "CMPYYWQ5MWUHXU2S",
+          "region": "ap-southeast-3",
+          "tier": "cache_global"
+        },
+        "ap-southeast-3.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS4-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "QGPEEPXC7ZGMVF95",
+          "region": "ap-southeast-3",
+          "tier": "on_demand"
+        },
+        "ap-southeast-3.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS4-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "S7PYYRMGVY66HW4M",
+          "region": "ap-southeast-3",
+          "tier": "on_demand"
+        },
+        "ap-southeast-5.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS7-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "CMTCBNRKJJMDMFSG",
+          "region": "ap-southeast-5",
+          "tier": "on_demand"
+        },
+        "ap-southeast-5.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS7-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "J5K467WB6GNBW9G8",
+          "region": "ap-southeast-5",
+          "tier": "on_demand"
+        },
+        "ap-southeast-5.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS7-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "U8DYKFCGJQNHNSMF",
+          "region": "ap-southeast-5",
+          "tier": "cache_global"
+        },
+        "ap-southeast-5.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS7-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "93QNCCRK56DR9A3Y",
+          "region": "ap-southeast-5",
+          "tier": "cache_global"
+        },
+        "ap-southeast-5.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS7-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "T2C38CYCAK43JANP",
+          "region": "ap-southeast-5",
+          "tier": "cache"
+        },
+        "ap-southeast-5.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS7-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "BA68K7396QT3KX9A",
+          "region": "ap-southeast-5",
+          "tier": "cache"
+        },
+        "ap-northeast-3.on_demand.output_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN3-amazon.ergo-1.0-mantle-output-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "J5PSMW4KMRQXSQKU",
+          "region": "ap-northeast-3",
+          "tier": "on_demand"
+        },
+        "ap-northeast-3.on_demand.input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN3-amazon.ergo-1.0-mantle-input-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "E5U22ZQY9FURV4UT",
+          "region": "ap-northeast-3",
+          "tier": "on_demand"
+        },
+        "ap-northeast-3.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN3-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+          "unit": "1K tokens",
+          "product_sku": "56JT54NAUC3CXUGR",
+          "region": "ap-northeast-3",
+          "tier": "cache"
+        },
+        "ap-northeast-3.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN3-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+          "unit": "1K tokens",
+          "product_sku": "K48N6U4PKK92933J",
+          "region": "ap-northeast-3",
+          "tier": "cache"
+        },
+        "ap-northeast-3.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN3-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "N843R29DU57P9C54",
+          "region": "ap-northeast-3",
+          "tier": "cache_global"
+        },
+        "ap-northeast-3.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN3-amazon.ergo-1.0-mantle-cache-read-tokens-global-standard",
+          "unit": "1K tokens",
+          "product_sku": "FRYQR83JTPA8ZFT3",
+          "region": "ap-northeast-3",
+          "tier": "cache_global"
+        }
+      }
+    },
+    {
+      "model_id": "amazon.ergo-1.0-mantle-cache-read-tokens",
+      "display_name": "Ergo 1.0 Mantle Cache Read Tokens",
+      "provider": "Amazon",
+      "pricing_type": "token",
+      "pricing_source": "price_list",
+      "regions": [
+        "us-east-1"
+      ],
+      "on_demand": {
+        "input_per_1m": null,
+        "output_per_1m": null,
+        "standard_per_image": null,
+        "premium_per_image": null,
+        "per_second": null,
+        "per_search_unit": null
+      },
+      "context_window": null,
+      "modalities": [
+        "text"
+      ],
+      "notes": null,
+      "availability": "ga",
+      "alternate_ids": [],
+      "list_prices": {
+        "ap-southeast-4": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-6": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-west-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "me-central-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "il-central-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ca-central-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-east-2": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-5": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-central-2": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-south-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-2": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-3": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "sa-east-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-south-2": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ca-west-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-northeast-3": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-northeast-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "af-south-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "mx-central-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-west-2": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-north-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "me-south-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-northeast-2": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-west-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-east-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-7": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-south-2": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-west-2": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-east-2": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-west-3": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-central-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-south-1": {
+          "cache": {
+            "read_input_per_1m": 0.033,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        }
+      },
+      "price_provenance": {
+        "ap-southeast-4.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS6-amazon.ergo-1.0-mantle-cache-read-tokens-batch",
+          "unit": "1K tokens",
+          "product_sku": "YZY3SHAW6CGPEHM5",
+          "region": "ap-southeast-4",
+          "tier": "cache"
+        },
+        "ap-southeast-6.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS8-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "GG7ZPAEVR9PZW79S",
+          "region": "ap-southeast-6",
+          "tier": "cache"
+        },
+        "us-west-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW1-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "6D7VS6C4V2XW88KD",
+          "region": "us-west-1",
+          "tier": "cache"
+        },
+        "me-central-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MEC1-amazon.ergo-1.0-mantle-cache-read-tokens-batch",
+          "unit": "1K tokens",
+          "product_sku": "GC4X5DNF9WRQUF34",
+          "region": "me-central-1",
+          "tier": "cache"
+        },
+        "il-central-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "ILC1-amazon.ergo-1.0-mantle-cache-read-tokens-batch",
+          "unit": "1K tokens",
+          "product_sku": "D83JEWUDZPPVY7X2",
+          "region": "il-central-1",
+          "tier": "cache"
+        },
+        "ca-central-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN1-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "K4663Q3ABC55EVDV",
+          "region": "ca-central-1",
+          "tier": "cache"
+        },
+        "us-east-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE2-amazon.ergo-1.0-mantle-cache-read-tokens-batch",
+          "unit": "1K tokens",
+          "product_sku": "6ZRYCWGVDKNWUGAC",
+          "region": "us-east-2",
+          "tier": "cache"
+        },
+        "ap-southeast-5.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS7-amazon.ergo-1.0-mantle-cache-read-tokens-batch",
+          "unit": "1K tokens",
+          "product_sku": "8KN93FG8G5VYXUWQ",
+          "region": "ap-southeast-5",
+          "tier": "cache"
+        },
+        "eu-central-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC2-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "QQ3ZTXB4PJADFVZB",
+          "region": "eu-central-2",
+          "tier": "cache"
+        },
+        "eu-south-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS1-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "4K9VVB28NENZ62E7",
+          "region": "eu-south-1",
+          "tier": "cache"
+        },
+        "ap-southeast-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS2-amazon.ergo-1.0-mantle-cache-read-tokens-batch",
+          "unit": "1K tokens",
+          "product_sku": "2PMYJ5CJA6YXBKBT",
+          "region": "ap-southeast-2",
+          "tier": "cache"
+        },
+        "ap-southeast-3.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS4-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "JGAWTNUADDXSBEDH",
+          "region": "ap-southeast-3",
+          "tier": "cache"
+        },
+        "sa-east-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "SAE1-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "CVCRQC6X7QZU74KM",
+          "region": "sa-east-1",
+          "tier": "cache"
+        },
+        "eu-south-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS2-amazon.ergo-1.0-mantle-cache-read-tokens-batch",
+          "unit": "1K tokens",
+          "product_sku": "ANTA2HQXJEEPRF52",
+          "region": "eu-south-2",
+          "tier": "cache"
+        },
+        "ca-west-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN2-amazon.ergo-1.0-mantle-cache-read-tokens-batch",
+          "unit": "1K tokens",
+          "product_sku": "HAKDSB3HKNVT5PB5",
+          "region": "ca-west-1",
+          "tier": "cache"
+        },
+        "ap-northeast-3.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN3-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "EMBMY2M7KR2CET8B",
+          "region": "ap-northeast-3",
+          "tier": "cache"
+        },
+        "ap-northeast-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN1-amazon.ergo-1.0-mantle-cache-read-tokens-batch",
+          "unit": "1K tokens",
+          "product_sku": "6HR8M9DEG8Q62SS9",
+          "region": "ap-northeast-1",
+          "tier": "cache"
+        },
+        "af-south-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "AFS1-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "HSBKQJSY7WGHH74B",
+          "region": "af-south-1",
+          "tier": "cache"
+        },
+        "ap-southeast-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS1-amazon.ergo-1.0-mantle-cache-read-tokens-batch",
+          "unit": "1K tokens",
+          "product_sku": "JY33TXRRBV3CUBHS",
+          "region": "ap-southeast-1",
+          "tier": "cache"
+        },
+        "mx-central-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MXC1-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "HNU2N6V7J977M5FR",
+          "region": "mx-central-1",
+          "tier": "cache"
+        },
+        "eu-west-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW2-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "A6RQ4MADHBZFEQC5",
+          "region": "eu-west-2",
+          "tier": "cache"
+        },
+        "eu-north-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUN1-amazon.ergo-1.0-mantle-cache-read-tokens-batch",
+          "unit": "1K tokens",
+          "product_sku": "D3F584ZFA2M3B3WX",
+          "region": "eu-north-1",
+          "tier": "cache"
+        },
+        "me-south-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MES1-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "QCAGHJQY5A4U5MND",
+          "region": "me-south-1",
+          "tier": "cache"
+        },
+        "ap-northeast-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN2-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "C572AEHT35PB5DUR",
+          "region": "ap-northeast-2",
+          "tier": "cache"
+        },
+        "eu-west-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EU-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "5T5YNU8MJKGC4GV6",
+          "region": "eu-west-1",
+          "tier": "cache"
+        },
+        "us-east-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE1-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "5D4APA7DEUSMNSVQ",
+          "region": "us-east-1",
+          "tier": "cache"
+        },
+        "ap-southeast-7.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS9-amazon.ergo-1.0-mantle-cache-read-tokens-batch",
+          "unit": "1K tokens",
+          "product_sku": "EEBKZQXAF3S3P4TU",
+          "region": "ap-southeast-7",
+          "tier": "cache"
+        },
+        "ap-south-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS5-amazon.ergo-1.0-mantle-cache-read-tokens-batch",
+          "unit": "1K tokens",
+          "product_sku": "YW3SAZKUY3C5VTMB",
+          "region": "ap-south-2",
+          "tier": "cache"
+        },
+        "us-west-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW2-amazon.ergo-1.0-mantle-cache-read-tokens-batch",
+          "unit": "1K tokens",
+          "product_sku": "7D6VJX6EWQB8BDS5",
+          "region": "us-west-2",
+          "tier": "cache"
+        },
+        "ap-east-2.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APE2-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "H6KUMQPWSEJ2QHMA",
+          "region": "ap-east-2",
+          "tier": "cache"
+        },
+        "eu-west-3.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW3-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "R4D9SKQT5BZQAKCW",
+          "region": "eu-west-3",
+          "tier": "cache"
+        },
+        "eu-central-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC1-amazon.ergo-1.0-mantle-cache-read-tokens-flex",
+          "unit": "1K tokens",
+          "product_sku": "N2UDUKQFM43N4NAP",
+          "region": "eu-central-1",
+          "tier": "cache"
+        },
+        "ap-south-1.cache.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS3-amazon.ergo-1.0-mantle-cache-read-tokens-batch",
+          "unit": "1K tokens",
+          "product_sku": "456WCM4Q6JQKB9KY",
+          "region": "ap-south-1",
+          "tier": "cache"
+        }
+      }
+    },
+    {
+      "model_id": "amazon.ergo-1.0-mantle-cache-read-tokens-global",
+      "display_name": "Ergo 1.0 Mantle Cache Read Tokens Global",
+      "provider": "Amazon",
+      "pricing_type": "token",
+      "pricing_source": "price_list",
+      "regions": [
+        "us-east-1"
+      ],
+      "on_demand": {
+        "input_per_1m": null,
+        "output_per_1m": null,
+        "standard_per_image": null,
+        "premium_per_image": null,
+        "per_second": null,
+        "per_search_unit": null
+      },
+      "context_window": null,
+      "modalities": [
+        "text"
+      ],
+      "notes": null,
+      "availability": "ga",
+      "alternate_ids": [],
+      "list_prices": {
+        "ap-northeast-2": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "me-south-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-2": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "il-central-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ca-west-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-central-2": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-northeast-3": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-south-2": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-7": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ca-central-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "sa-east-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-west-2": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-west-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-east-2": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-3": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-south-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-5": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "mx-central-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "me-central-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-east-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-6": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-south-2": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-north-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-northeast-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-4": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-west-3": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-west-2": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-west-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-central-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-east-2": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "af-south-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-south-1": {
+          "cache_global": {
+            "read_input_per_1m": 0.03,
+            "write_input_per_1m": null,
+            "write_1h_input_per_1m": null
+          }
+        }
+      },
+      "price_provenance": {
+        "ap-northeast-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN2-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "CD6CXA3CVJVR637Z",
+          "region": "ap-northeast-2",
+          "tier": "cache_global"
+        },
+        "me-south-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MES1-amazon.ergo-1.0-mantle-cache-read-tokens-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "VPHRPEZ5NZ6UKV88",
+          "region": "me-south-1",
+          "tier": "cache_global"
+        },
+        "ap-southeast-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS2-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "EVAWDU86SZC3XQPP",
+          "region": "ap-southeast-2",
+          "tier": "cache_global"
+        },
+        "il-central-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "ILC1-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "986RPC8P6UU7HJBC",
+          "region": "il-central-1",
+          "tier": "cache_global"
+        },
+        "ca-west-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN2-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "Y9Y2QNF692AM5WHX",
+          "region": "ca-west-1",
+          "tier": "cache_global"
+        },
+        "eu-central-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC2-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "QMW2JAKVYGF5965N",
+          "region": "eu-central-2",
+          "tier": "cache_global"
+        },
+        "ap-northeast-3.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN3-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "PRZFPU6G5AMRCND7",
+          "region": "ap-northeast-3",
+          "tier": "cache_global"
+        },
+        "ap-south-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS5-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "TWXVB644UTESCNQP",
+          "region": "ap-south-2",
+          "tier": "cache_global"
+        },
+        "ap-southeast-7.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS9-amazon.ergo-1.0-mantle-cache-read-tokens-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "9BEUKCN4RG8FVZ3S",
+          "region": "ap-southeast-7",
+          "tier": "cache_global"
+        },
+        "ca-central-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN1-amazon.ergo-1.0-mantle-cache-read-tokens-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "D9UWMW8V5TGUG54B",
+          "region": "ca-central-1",
+          "tier": "cache_global"
+        },
+        "sa-east-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "SAE1-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "XQZKPRRUNF36PP87",
+          "region": "sa-east-1",
+          "tier": "cache_global"
+        },
+        "eu-west-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW2-amazon.ergo-1.0-mantle-cache-read-tokens-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "H7K8UA8V3ZUUR4EV",
+          "region": "eu-west-2",
+          "tier": "cache_global"
+        },
+        "us-west-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW1-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "WXQ3SVA44KTUT5JP",
+          "region": "us-west-1",
+          "tier": "cache_global"
+        },
+        "us-east-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE2-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "EQ6YSZ87XP273X6U",
+          "region": "us-east-2",
+          "tier": "cache_global"
+        },
+        "ap-southeast-3.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS4-amazon.ergo-1.0-mantle-cache-read-tokens-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "9Y946FYHA8TDG5ZY",
+          "region": "ap-southeast-3",
+          "tier": "cache_global"
+        },
+        "ap-south-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS3-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "ZVZZB9VB5F96NEXM",
+          "region": "ap-south-1",
+          "tier": "cache_global"
+        },
+        "ap-southeast-5.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS7-amazon.ergo-1.0-mantle-cache-read-tokens-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "AKYPY6J6943TSSY4",
+          "region": "ap-southeast-5",
+          "tier": "cache_global"
+        },
+        "mx-central-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MXC1-amazon.ergo-1.0-mantle-cache-read-tokens-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "UHGNJ4X8KYJ83QUX",
+          "region": "mx-central-1",
+          "tier": "cache_global"
+        },
+        "me-central-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MEC1-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "8H4P3YZF2S4JBNCM",
+          "region": "me-central-1",
+          "tier": "cache_global"
+        },
+        "us-east-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE1-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "JC5MPJYQ8AZMTSGD",
+          "region": "us-east-1",
+          "tier": "cache_global"
+        },
+        "ap-southeast-6.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS8-amazon.ergo-1.0-mantle-cache-read-tokens-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "XVP9B36DW6ZM7SFA",
+          "region": "ap-southeast-6",
+          "tier": "cache_global"
+        },
+        "eu-south-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS2-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "VP29QHQPNB795KXZ",
+          "region": "eu-south-2",
+          "tier": "cache_global"
+        },
+        "ap-southeast-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS1-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "HSKFAA48QJBBNZ66",
+          "region": "ap-southeast-1",
+          "tier": "cache_global"
+        },
+        "eu-north-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUN1-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "B8N4Y6YFRG4WJVKX",
+          "region": "eu-north-1",
+          "tier": "cache_global"
+        },
+        "ap-northeast-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN1-amazon.ergo-1.0-mantle-cache-read-tokens-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "RBJX6CKCVBS723YE",
+          "region": "ap-northeast-1",
+          "tier": "cache_global"
+        },
+        "ap-southeast-4.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS6-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "NKVUX3MJQNW5TBZU",
+          "region": "ap-southeast-4",
+          "tier": "cache_global"
+        },
+        "eu-west-3.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW3-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "6ATMUM5ZBHYE3NVR",
+          "region": "eu-west-3",
+          "tier": "cache_global"
+        },
+        "us-west-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW2-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "VDPNWCHMUSHQXY38",
+          "region": "us-west-2",
+          "tier": "cache_global"
+        },
+        "eu-west-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EU-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "ZHVD8PFF83XXR5YS",
+          "region": "eu-west-1",
+          "tier": "cache_global"
+        },
+        "eu-central-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC1-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "GQZETQVDQSMPZJ33",
+          "region": "eu-central-1",
+          "tier": "cache_global"
+        },
+        "ap-east-2.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APE2-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "WGXBJ769XTUS5K22",
+          "region": "ap-east-2",
+          "tier": "cache_global"
+        },
+        "af-south-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "AFS1-amazon.ergo-1.0-mantle-cache-read-tokens-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "BYPAUN69PCMTW8AJ",
+          "region": "af-south-1",
+          "tier": "cache_global"
+        },
+        "eu-south-1.cache_global.read_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS1-amazon.ergo-1.0-mantle-cache-read-tokens-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "2MGXVA3V65HSXDRF",
+          "region": "eu-south-1",
+          "tier": "cache_global"
+        }
+      }
+    },
+    {
+      "model_id": "amazon.ergo-1.0-mantle-cache-write-tokens-30m",
+      "display_name": "Ergo 1.0 Mantle Cache Write Tokens 30m",
+      "provider": "Amazon",
+      "pricing_type": "token",
+      "pricing_source": "price_list",
+      "regions": [
+        "us-east-1"
+      ],
+      "on_demand": {
+        "input_per_1m": null,
+        "output_per_1m": null,
+        "standard_per_image": null,
+        "premium_per_image": null,
+        "per_second": null,
+        "per_search_unit": null
+      },
+      "context_window": null,
+      "modalities": [
+        "text"
+      ],
+      "notes": null,
+      "availability": "ga",
+      "alternate_ids": [],
+      "list_prices": {
+        "eu-west-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-3": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ca-central-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-northeast-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-7": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-northeast-2": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "af-south-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-west-3": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-northeast-3": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-south-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-2": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-west-2": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-west-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "me-south-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-south-2": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-south-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "me-central-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "il-central-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "sa-east-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-north-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-central-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-6": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-south-2": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-west-2": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-5": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ca-west-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-central-2": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-east-2": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "mx-central-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-east-1": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-4": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-east-2": {
+          "cache": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.375,
+            "write_1h_input_per_1m": null
+          }
+        }
+      },
+      "price_provenance": {
+        "eu-west-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EU-amazon.ergo-1.0-mantle-cache-write-tokens-30m-batch",
+          "unit": "1K tokens",
+          "product_sku": "9JC9ZGWHWWR3XX63",
+          "region": "eu-west-1",
+          "tier": "cache"
+        },
+        "ap-southeast-3.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS4-amazon.ergo-1.0-mantle-cache-write-tokens-30m-batch",
+          "unit": "1K tokens",
+          "product_sku": "KGY5BMETX5PNDPDQ",
+          "region": "ap-southeast-3",
+          "tier": "cache"
+        },
+        "ca-central-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-batch",
+          "unit": "1K tokens",
+          "product_sku": "WK46V87MNV3PV6EW",
+          "region": "ca-central-1",
+          "tier": "cache"
+        },
+        "ap-northeast-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "DZ8CJDP8J2E6CZ7M",
+          "region": "ap-northeast-1",
+          "tier": "cache"
+        },
+        "ap-southeast-7.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS9-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "9EXSEV5X5KX3QZS6",
+          "region": "ap-southeast-7",
+          "tier": "cache"
+        },
+        "ap-northeast-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-batch",
+          "unit": "1K tokens",
+          "product_sku": "2KN5ZMWDXQAN4UXN",
+          "region": "ap-northeast-2",
+          "tier": "cache"
+        },
+        "af-south-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "AFS1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "B5RKUX3S9TG4T8JQ",
+          "region": "af-south-1",
+          "tier": "cache"
+        },
+        "eu-west-3.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW3-amazon.ergo-1.0-mantle-cache-write-tokens-30m-batch",
+          "unit": "1K tokens",
+          "product_sku": "W9NTFDSHPZPCUWRY",
+          "region": "eu-west-3",
+          "tier": "cache"
+        },
+        "ap-northeast-3.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN3-amazon.ergo-1.0-mantle-cache-write-tokens-30m-batch",
+          "unit": "1K tokens",
+          "product_sku": "5KCMNX5KF7EEB956",
+          "region": "ap-northeast-3",
+          "tier": "cache"
+        },
+        "eu-south-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "3S47JG98SZN4A3SM",
+          "region": "eu-south-1",
+          "tier": "cache"
+        },
+        "ap-southeast-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "CAN4AGEBEQFFPZY6",
+          "region": "ap-southeast-2",
+          "tier": "cache"
+        },
+        "eu-west-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "5GNAR5R8MTDYJZD6",
+          "region": "eu-west-2",
+          "tier": "cache"
+        },
+        "us-west-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "7HVVDMDU4CGB2ADB",
+          "region": "us-west-1",
+          "tier": "cache"
+        },
+        "me-south-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MES1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "2SVZVE2EBF53E2PM",
+          "region": "me-south-1",
+          "tier": "cache"
+        },
+        "eu-south-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "ESFGGEM7HSG7HD2M",
+          "region": "eu-south-2",
+          "tier": "cache"
+        },
+        "ap-south-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS3-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "M5FPRJHZ9S4N68DH",
+          "region": "ap-south-1",
+          "tier": "cache"
+        },
+        "me-central-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MEC1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "D5UTJNDWJGSGGWC3",
+          "region": "me-central-1",
+          "tier": "cache"
+        },
+        "il-central-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "ILC1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-batch",
+          "unit": "1K tokens",
+          "product_sku": "CAT4J2YDWM35QRQ6",
+          "region": "il-central-1",
+          "tier": "cache"
+        },
+        "sa-east-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "SAE1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-batch",
+          "unit": "1K tokens",
+          "product_sku": "WJKE7VQ5CF2FNAGT",
+          "region": "sa-east-1",
+          "tier": "cache"
+        },
+        "eu-north-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUN1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-batch",
+          "unit": "1K tokens",
+          "product_sku": "7E9ABJ2SMED34XM4",
+          "region": "eu-north-1",
+          "tier": "cache"
+        },
+        "eu-central-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-batch",
+          "unit": "1K tokens",
+          "product_sku": "2U4HJVSDZDPAVWHV",
+          "region": "eu-central-1",
+          "tier": "cache"
+        },
+        "ap-southeast-6.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS8-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "6JAP6ZXFYDW9NTS8",
+          "region": "ap-southeast-6",
+          "tier": "cache"
+        },
+        "ap-south-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS5-amazon.ergo-1.0-mantle-cache-write-tokens-30m-batch",
+          "unit": "1K tokens",
+          "product_sku": "C2GBNYT6VNJVX7DV",
+          "region": "ap-south-2",
+          "tier": "cache"
+        },
+        "us-west-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "RB4U4XFDAXRHMBMG",
+          "region": "us-west-2",
+          "tier": "cache"
+        },
+        "ap-southeast-5.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS7-amazon.ergo-1.0-mantle-cache-write-tokens-30m-batch",
+          "unit": "1K tokens",
+          "product_sku": "455Q3PFUUSHQWMBZ",
+          "region": "ap-southeast-5",
+          "tier": "cache"
+        },
+        "ca-west-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-batch",
+          "unit": "1K tokens",
+          "product_sku": "NF7QPP7VZB9CMQXM",
+          "region": "ca-west-1",
+          "tier": "cache"
+        },
+        "eu-central-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "HZGPH435BV7UBTAA",
+          "region": "eu-central-2",
+          "tier": "cache"
+        },
+        "ap-southeast-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "HN6HZZZXDXR4QQYZ",
+          "region": "ap-southeast-1",
+          "tier": "cache"
+        },
+        "ap-east-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APE2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "EU8ZXJJARW4XQ92R",
+          "region": "ap-east-2",
+          "tier": "cache"
+        },
+        "mx-central-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MXC1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "AXQAVFK4DM3PXP35",
+          "region": "mx-central-1",
+          "tier": "cache"
+        },
+        "us-east-1.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-batch",
+          "unit": "1K tokens",
+          "product_sku": "QS4W5PTCUQ69A333",
+          "region": "us-east-1",
+          "tier": "cache"
+        },
+        "ap-southeast-4.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS6-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "QEBAPFHNRKAXDF7V",
+          "region": "ap-southeast-4",
+          "tier": "cache"
+        },
+        "us-east-2.cache.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-flex",
+          "unit": "1K tokens",
+          "product_sku": "PRUB7Q6A2DK3R7DB",
+          "region": "us-east-2",
+          "tier": "cache"
+        }
+      }
+    },
+    {
+      "model_id": "amazon.ergo-1.0-mantle-cache-write-tokens-30m-global",
+      "display_name": "Ergo 1.0 Mantle Cache Write Tokens 30m Global",
+      "provider": "Amazon",
+      "pricing_type": "token",
+      "pricing_source": "price_list",
+      "regions": [
+        "us-east-1"
+      ],
+      "on_demand": {
+        "input_per_1m": null,
+        "output_per_1m": null,
+        "standard_per_image": null,
+        "premium_per_image": null,
+        "per_second": null,
+        "per_search_unit": null
+      },
+      "context_window": null,
+      "modalities": [
+        "text"
+      ],
+      "notes": null,
+      "availability": "ga",
+      "alternate_ids": [],
+      "list_prices": {
+        "eu-south-2": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ca-west-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-central-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-north-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-northeast-2": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ca-central-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-7": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-northeast-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-east-2": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "mx-central-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-3": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-northeast-3": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-west-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-west-2": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-west-3": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-4": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-6": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "af-south-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-5": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-central-2": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-south-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "sa-east-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-south-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-east-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-south-2": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "us-west-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-east-2": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "eu-west-2": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "il-central-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "me-south-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "ap-southeast-2": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        },
+        "me-central-1": {
+          "cache_global": {
+            "read_input_per_1m": null,
+            "write_input_per_1m": 1.25,
+            "write_1h_input_per_1m": null
+          }
+        }
+      },
+      "price_provenance": {
+        "eu-south-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "JM9NP3KAVMVU5QB6",
+          "region": "eu-south-2",
+          "tier": "cache_global"
+        },
+        "ca-west-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "3MV3BBMFRQH98SEH",
+          "region": "ca-west-1",
+          "tier": "cache_global"
+        },
+        "eu-central-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "YE6M9KGMB5W9DP3B",
+          "region": "eu-central-1",
+          "tier": "cache_global"
+        },
+        "eu-north-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUN1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "HWHP54E8PPCKU3VA",
+          "region": "eu-north-1",
+          "tier": "cache_global"
+        },
+        "ap-northeast-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "76TK277V3SQEKBKB",
+          "region": "ap-northeast-2",
+          "tier": "cache_global"
+        },
+        "ap-southeast-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "9HQZE6BNMHF3SH2Z",
+          "region": "ap-southeast-1",
+          "tier": "cache_global"
+        },
+        "ca-central-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "CAN1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "SNCSHK3XA7MNRPMT",
+          "region": "ca-central-1",
+          "tier": "cache_global"
+        },
+        "ap-southeast-7.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS9-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "SZQZF7F89Q6GDCQK",
+          "region": "ap-southeast-7",
+          "tier": "cache_global"
+        },
+        "ap-northeast-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "D77Z75873RNX8ES9",
+          "region": "ap-northeast-1",
+          "tier": "cache_global"
+        },
+        "us-east-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "9WD295R9KB3F8DNJ",
+          "region": "us-east-2",
+          "tier": "cache_global"
+        },
+        "mx-central-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MXC1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "A5B3FPUVZAT7HCTB",
+          "region": "mx-central-1",
+          "tier": "cache_global"
+        },
+        "ap-southeast-3.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS4-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "8JTM66EYW6NUZDHV",
+          "region": "ap-southeast-3",
+          "tier": "cache_global"
+        },
+        "ap-northeast-3.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APN3-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "T4UARA3YX74ZY62U",
+          "region": "ap-northeast-3",
+          "tier": "cache_global"
+        },
+        "eu-west-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EU-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "PGCU4PHX8XW57FJS",
+          "region": "eu-west-1",
+          "tier": "cache_global"
+        },
+        "us-west-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "R8VUYJHNNF4KA37A",
+          "region": "us-west-2",
+          "tier": "cache_global"
+        },
+        "eu-west-3.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW3-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "DYRY2BV9QX5WYKBK",
+          "region": "eu-west-3",
+          "tier": "cache_global"
+        },
+        "ap-southeast-4.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS6-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "4CRQ2QVXXA8TEACC",
+          "region": "ap-southeast-4",
+          "tier": "cache_global"
+        },
+        "ap-southeast-6.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS8-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "BMAYHT2PUTCBGCUD",
+          "region": "ap-southeast-6",
+          "tier": "cache_global"
+        },
+        "af-south-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "AFS1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "Y535WEGRTAE4USVG",
+          "region": "af-south-1",
+          "tier": "cache_global"
+        },
+        "ap-southeast-5.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS7-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "6XACBUCVP67H9H4C",
+          "region": "ap-southeast-5",
+          "tier": "cache_global"
+        },
+        "eu-central-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUC2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "ZCJFPQJPEGT2T9AQ",
+          "region": "eu-central-2",
+          "tier": "cache_global"
+        },
+        "eu-south-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUS1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "DBXPG2NB7C36N88T",
+          "region": "eu-south-1",
+          "tier": "cache_global"
+        },
+        "sa-east-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "SAE1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "T3JR3HHYGGKBAGHJ",
+          "region": "sa-east-1",
+          "tier": "cache_global"
+        },
+        "ap-south-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS3-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "A6HU7HDX29YKEJDC",
+          "region": "ap-south-1",
+          "tier": "cache_global"
+        },
+        "us-east-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USE1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "ZY82UGNTUSS4Q45C",
+          "region": "us-east-1",
+          "tier": "cache_global"
+        },
+        "ap-south-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS5-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "AXCCVRSZ7Q7W7RGE",
+          "region": "ap-south-2",
+          "tier": "cache_global"
+        },
+        "us-west-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "USW1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "XW5PRPUAWXTKQURD",
+          "region": "us-west-1",
+          "tier": "cache_global"
+        },
+        "ap-east-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APE2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "K9NVRY4FPC2TGUAZ",
+          "region": "ap-east-2",
+          "tier": "cache_global"
+        },
+        "eu-west-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "EUW2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "ZPF9XN934M9MF8W8",
+          "region": "eu-west-2",
+          "tier": "cache_global"
+        },
+        "il-central-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "ILC1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "PB284XCDYXWYP9B6",
+          "region": "il-central-1",
+          "tier": "cache_global"
+        },
+        "me-south-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MES1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-batch",
+          "unit": "1K tokens",
+          "product_sku": "6ZSWBH9MRGU8MC45",
+          "region": "me-south-1",
+          "tier": "cache_global"
+        },
+        "ap-southeast-2.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "APS2-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "PNJGJEW49UHU8EJM",
+          "region": "ap-southeast-2",
+          "tier": "cache_global"
+        },
+        "me-central-1.cache_global.write_input_per_1m": {
+          "offer": "AmazonBedrock",
+          "usagetype": "MEC1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-global-flex",
+          "unit": "1K tokens",
+          "product_sku": "PZB5RTB856ENTNMS",
+          "region": "me-central-1",
+          "tier": "cache_global"
         }
       }
     },
@@ -12400,9 +16769,9 @@
         },
         "ap-south-2.cache.read_input_per_1m": {
           "offer": "AmazonBedrockFoundationModels",
-          "usagetype": "APS5-MP:APS5_cache_read_tokens_standard-Units",
+          "usagetype": "APS5-MP:APS5_CacheReadInputTokenCount-Units",
           "unit": "1M tokens",
-          "product_sku": "47RSJ2UZRHJA756X",
+          "product_sku": "MV5NP6FXS9NEQQHA",
           "region": "ap-south-2",
           "tier": "cache"
         },
@@ -12440,9 +16809,9 @@
         },
         "ap-south-1.batch.input_per_1m": {
           "offer": "AmazonBedrockFoundationModels",
-          "usagetype": "APS3-MP:APS3_input_tokens_batch-Units",
+          "usagetype": "APS3-MP:APS3_InputTokenCount_Batch-Units",
           "unit": "1M tokens",
-          "product_sku": "E67TGSNYXK9676NP",
+          "product_sku": "ZBR8F6YMACSUFM7H",
           "region": "ap-south-1",
           "tier": "batch"
         },
@@ -12464,9 +16833,9 @@
         },
         "ap-south-1.cache.read_input_per_1m": {
           "offer": "AmazonBedrockFoundationModels",
-          "usagetype": "APS3-MP:APS3_cache_read_tokens_standard-Units",
+          "usagetype": "APS3-MP:APS3_CacheReadInputTokenCount-Units",
           "unit": "1M tokens",
-          "product_sku": "D3XVYGB8EXC7UE76",
+          "product_sku": "5YV765DFF6B7KTM7",
           "region": "ap-south-1",
           "tier": "cache"
         }
@@ -45724,9 +50093,9 @@
         },
         "eu-central-1.on_demand.input_per_1m": {
           "offer": "AmazonBedrockFoundationModels",
-          "usagetype": "EUC1-MP:EUC1_InputTokenCount-Units",
+          "usagetype": "EUC1-MP:EUC1_inputTokenCount-Units",
           "unit": "1M tokens",
-          "product_sku": "R655RUTRJZNNCY95",
+          "product_sku": "VNDT6CAETZAUKQ7J",
           "region": "eu-central-1",
           "tier": "on_demand"
         },
@@ -46033,17 +50402,17 @@
         },
         "ap-southeast-1.on_demand.input_per_1m": {
           "offer": "AmazonBedrockFoundationModels",
-          "usagetype": "APS1-MP:APS1_InputTokenCount-Units",
+          "usagetype": "APS1-MP:APS1_inputTokenCount-Units",
           "unit": "1M tokens",
-          "product_sku": "DWBFCEXT3RBR4JG5",
+          "product_sku": "5DR52XWJGC8JFC5P",
           "region": "ap-southeast-1",
           "tier": "on_demand"
         },
         "eu-central-1.on_demand.input_per_1m": {
           "offer": "AmazonBedrockFoundationModels",
-          "usagetype": "EUC1-MP:EUC1_inputTokenCount-Units",
+          "usagetype": "EUC1-MP:EUC1_InputTokenCount-Units",
           "unit": "1M tokens",
-          "product_sku": "G74WTN9ZDF6D46HB",
+          "product_sku": "V9HF3RJABM3VYAM3",
           "region": "eu-central-1",
           "tier": "on_demand"
         },
@@ -78858,17 +83227,17 @@
       "price_provenance": {
         "us-east-1.on_demand.standard_per_image": {
           "offer": "AmazonBedrockFoundationModels",
-          "usagetype": "USE1-MP:USE1_created_image-Units",
+          "usagetype": "USE1-MP:USE1_created_image_stable_image_core-Units",
           "unit": "image",
-          "product_sku": "AD7NH94BXUDP8MGM",
+          "product_sku": "FEH839MQNNVY3ETN",
           "region": "us-east-1",
           "tier": "on_demand"
         },
         "us-west-2.on_demand.standard_per_image": {
           "offer": "AmazonBedrockFoundationModels",
-          "usagetype": "USW2-MP:USW2_created_image_stable_image_core-Units",
+          "usagetype": "USW2-MP:USW2_created_image-Units",
           "unit": "image",
-          "product_sku": "NCSHF252RXA4FW7P",
+          "product_sku": "8S7ZRP8WNQC344XN",
           "region": "us-west-2",
           "tier": "on_demand"
         }
@@ -79158,9 +83527,9 @@
       "price_provenance": {
         "us-east-1.on_demand.standard_per_image": {
           "offer": "AmazonBedrockFoundationModels",
-          "usagetype": "USE1-MP:USE1_Created_image-Units",
+          "usagetype": "USE1-MP:USE1_created_image_stable_image_ultra-Units",
           "unit": "image",
-          "product_sku": "JEBJXH4YM3SMBBKH",
+          "product_sku": "XRN3NSEA3X6TQAWX",
           "region": "us-east-1",
           "tier": "on_demand"
         },
@@ -90745,12 +95114,12 @@
     }
   ],
   "scrape": {
-    "models_matched": 231,
-    "models_in_catalog": 236,
-    "models_with_prices": 213,
+    "models_matched": 236,
+    "models_in_catalog": 241,
+    "models_with_prices": 214,
     "models_known_to_aws": 147,
     "coverage_pct": 98,
-    "price_coverage_pct": 90,
+    "price_coverage_pct": 89,
     "inventory_coverage_pct": 100,
     "warnings": [
       "Low automated coverage: most AWS prices use JS placeholders; curate data/pricing.json manually or add a Price List API source.",
@@ -91872,7 +96241,82 @@
       "Unmapped Price List service (add override): OpenAI Daybreak Red: GPT-5.6 Cyber",
       "Unmapped Price List service (add override): OpenAI GPT-6.2 Astra",
       "Unmapped Price List service (add override): OpenAI GPT-6.2 Sol",
-      "Unmapped Price List service (add override): Stability AI Image Services"
+      "Unmapped Price List service (add override): Stability AI Image Services",
+      "Unmapped Price List service (add override): OpenAI Daybreak Blue: GPT-6 Luna",
+      "Unmapped Price List service (add override): OpenAI Daybreak Blue: GPT-6 Sol",
+      "Unmapped Price List service (add override): OpenAI Daybreak Red: GPT-6 Cyber",
+      "Price conflict for anthropic.claude-haiku-5-5.us-gov-west-1.cache.read_input_per_1m: 0.06 vs 0.012 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ca-west-1.cache.write_1h_input_per_1m: 1.1 vs 0.22 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.me-south-1.cache_global.write_input_per_1m: 0.625 vs 0.125 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.sa-east-1.cache_global.write_1h_input_per_1m: 1.0 vs 0.2 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-central-1.cache_global.write_input_per_1m: 0.625 vs 0.125 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.me-south-1.on_demand_global.input_per_1m: 0.1 vs 0.5 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.us-east-1.cache.write_input_per_1m: 0.1375 vs 0.6875 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-central-1.cache_global.read_input_per_1m: 0.01 vs 0.05 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-northeast-3.cache_global.write_input_per_1m: 0.125 vs 0.625 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ca-central-1.cache_global.read_input_per_1m: 0.01 vs 0.05 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-southeast-2.cache.read_input_per_1m: 0.055 vs 0.011 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.me-south-1.cache_global.read_input_per_1m: 0.01 vs 0.05 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-east-2.on_demand_global.input_per_1m: 0.1 vs 0.5 (AmazonBedrockFoundationModels)",
+      "Price conflict for cohere.command-r-plus-v1:0.us-east-1.on_demand.input_per_1m: 0.5 vs 3.0 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-central-1.on_demand_global.output_per_1m: 0.5 vs 2.5 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-east-2.cache_global.read_input_per_1m: 0.05 vs 0.01 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.mx-central-1.cache_global.write_1h_input_per_1m: 0.2 vs 1.0 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-south-2.cache_global.write_input_per_1m: 0.625 vs 0.125 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-southeast-4.cache.read_input_per_1m: 0.011 vs 0.055 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.us-west-1.on_demand_global.output_per_1m: 2.5 vs 0.5 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-southeast-6.on_demand_global.output_per_1m: 2.5 vs 0.5 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ca-west-1.cache_global.write_input_per_1m: 0.125 vs 0.625 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.us-east-1.cache_global.write_input_per_1m: 0.625 vs 0.125 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.us-gov-west-1.cache.write_1h_input_per_1m: 1.2 vs 0.24 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-southeast-3.on_demand_global.input_per_1m: 0.1 vs 0.5 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.us-west-2.on_demand.input_per_1m: 0.11 vs 0.55 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.us-west-1.cache.read_input_per_1m: 0.011 vs 0.055 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.af-south-1.cache_global.read_input_per_1m: 0.05 vs 0.01 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-west-1.cache.write_1h_input_per_1m: 1.1 vs 0.22 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-3-haiku-20240307-v1:0.us-west-2.batch.input_per_1m: 0.125 vs 0.4 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.us-east-2.cache.write_1h_input_per_1m: 0.22 vs 1.1 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-west-3.cache_global.write_input_per_1m: 0.125 vs 0.625 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-south-1.on_demand_global.input_per_1m: 0.1 vs 0.5 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-south-2.on_demand.input_per_1m: 0.11 vs 0.55 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-central-2.cache.write_1h_input_per_1m: 0.22 vs 1.1 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-southeast-2.on_demand.input_per_1m: 0.55 vs 0.11 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-central-1.on_demand_global.input_per_1m: 0.1 vs 0.5 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.us-east-2.cache_global.write_1h_input_per_1m: 1.0 vs 0.2 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.us-west-2.cache_global.write_input_per_1m: 0.125 vs 0.625 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-north-1.cache_global.write_input_per_1m: 0.625 vs 0.125 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-south-1.cache.write_1h_input_per_1m: 0.22 vs 1.1 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ca-central-1.on_demand_global.input_per_1m: 0.1 vs 0.5 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-southeast-5.on_demand_global.output_per_1m: 0.5 vs 2.5 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-west-1.on_demand.output_per_1m: 2.75 vs 0.55 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-southeast-3.on_demand_global.output_per_1m: 0.5 vs 2.5 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.me-central-1.on_demand_global.input_per_1m: 0.5 vs 0.1 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-south-1.on_demand.output_per_1m: 0.55 vs 2.75 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-south-1.cache_global.write_input_per_1m: 0.125 vs 0.625 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-north-1.on_demand.input_per_1m: 0.11 vs 0.55 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-southeast-5.cache_global.write_input_per_1m: 0.625 vs 0.125 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-3-haiku-20240307-v1:0.us-east-1.batch.input_per_1m: 0.125 vs 0.4 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-southeast-1.on_demand_global.input_per_1m: 0.5 vs 0.1 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.us-east-1.on_demand_global.output_per_1m: 0.5 vs 2.5 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-south-1.cache_global.write_1h_input_per_1m: 1.0 vs 0.2 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-northeast-3.cache.read_input_per_1m: 0.011 vs 0.055 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.us-west-1.cache_global.write_input_per_1m: 0.625 vs 0.125 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-east-2.on_demand_global.output_per_1m: 0.5 vs 2.5 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-southeast-2.cache.write_1h_input_per_1m: 0.22 vs 1.1 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-northeast-2.cache_global.write_1h_input_per_1m: 0.2 vs 1.0 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-west-3.cache_global.write_1h_input_per_1m: 0.2 vs 1.0 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-south-1.cache_global.read_input_per_1m: 0.05 vs 0.01 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.us-gov-east-1.cache.read_input_per_1m: 0.06 vs 0.012 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-southeast-2.on_demand_global.input_per_1m: 0.5 vs 0.1 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-southeast-2.on_demand_global.output_per_1m: 0.5 vs 2.5 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-central-1.cache_global.write_1h_input_per_1m: 1.0 vs 0.2 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.eu-west-2.cache.read_input_per_1m: 0.011 vs 0.055 (AmazonBedrockFoundationModels)",
+      "Price conflict for anthropic.claude-haiku-5-5.ap-northeast-1.cache.write_input_per_1m: 0.6875 vs 0.1375 (AmazonBedrockFoundationModels)",
+      "Auto-provisioned catalog entry from Price List: amazon.ergo-1.0-mantle",
+      "Auto-provisioned catalog entry from Price List: amazon.ergo-1.0-mantle-cache-read-tokens-global",
+      "Auto-provisioned catalog entry from Price List: amazon.ergo-1.0-mantle-cache-write-tokens-30m-global",
+      "Auto-provisioned catalog entry from Price List: amazon.ergo-1.0-mantle-cache-write-tokens-30m",
+      "Auto-provisioned catalog entry from Price List: amazon.ergo-1.0-mantle-cache-read-tokens"
     ]
   }
 }
