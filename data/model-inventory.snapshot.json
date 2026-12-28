@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-10-12",
+  "synced_at": "2026-12-28",
   "regions_scanned": [
     "us-east-1",
     "us-west-2",
@@ -1278,6 +1278,28 @@
       ]
     },
     {
+      "modelId": "anthropic.claude-opus-5-6",
+      "modelName": "Claude Opus 5.6",
+      "providerName": "Anthropic",
+      "inputModalities": [
+        "TEXT"
+      ],
+      "outputModalities": [
+        "TEXT"
+      ],
+      "responseStreamingSupported": true,
+      "customizationsSupported": [],
+      "inferenceTypesSupported": [
+        "ON_DEMAND"
+      ],
+      "modelLifecycle": {
+        "status": "ACTIVE"
+      },
+      "regions": [
+        "us-east-1"
+      ]
+    },
+    {
       "modelId": "anthropic.claude-sonnet-4-20250514-v1:0",
       "modelName": "Claude Sonnet 4",
       "providerName": "Anthropic",
@@ -1361,6 +1383,28 @@
     {
       "modelId": "anthropic.claude-sonnet-5-5",
       "modelName": "Claude Sonnet 5.5",
+      "providerName": "Anthropic",
+      "inputModalities": [
+        "TEXT"
+      ],
+      "outputModalities": [
+        "TEXT"
+      ],
+      "responseStreamingSupported": true,
+      "customizationsSupported": [],
+      "inferenceTypesSupported": [
+        "ON_DEMAND"
+      ],
+      "modelLifecycle": {
+        "status": "ACTIVE"
+      },
+      "regions": [
+        "us-east-1"
+      ]
+    },
+    {
+      "modelId": "anthropic.claude-sonnet-5-6",
+      "modelName": "Claude Sonnet 5.6",
       "providerName": "Anthropic",
       "inputModalities": [
         "TEXT"
